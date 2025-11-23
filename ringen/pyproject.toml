@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ringen"
+version = "0.0.4"
+authors = [
+    {name="Aurora Jahan (legal name- Amit Hasan Arpon)", email="amit-hasan.arpon@physics.uu.se"},
+]
+description = "Random INput file GENerator. A module to generate perturbed SERPENT (and possibly MCNP in the future) input files."
+readme = "README.md"
+requires-python = ">=3.13"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+dependencies = [
+    "numpy==2.3.2",
+]

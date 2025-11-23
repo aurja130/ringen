@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: ringen
+Version: 0.0.4
+Summary: Random INput file GENerator. A module to generate perturbed SERPENT (and possibly MCNP in the future) input files.
+Author-email: "Aurora Jahan (legal name- Amit Hasan Arpon)" <amit-hasan.arpon@physics.uu.se>
+License-Expression: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy==2.3.2
+Dynamic: license-file
+
+A module to generate perturbed SERPENT input files.
